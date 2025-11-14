@@ -171,7 +171,6 @@ export const PDFDocument: React.FC<PDFDocumentProps> = ({ videoIdea }) => {
                       <Image
                         src={thumbnail.content}
                         style={styles.thumbnailImage}
-                        alt="Thumbnail suggestion"
                       />
                       {thumbnail.description && (
                         <Text style={styles.thumbnailText}>
